@@ -1,0 +1,13 @@
+{
+  "name": "Fuente Hydra juxs :3",
+  "version": 1,
+  "sources": [
+    {
+      "name": "Prueba",
+      "type": "direct",
+      "urls": [
+        "https://example.com/archivo.zip"
+      ]
+    }
+  ]
+}
